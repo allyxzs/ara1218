@@ -1,0 +1,46 @@
+{
+    "tasks": [
+        {
+            "automatablePct": 90,
+            "errorRatePct": 4,
+            "minutesPerRun": 6,
+            "name": "Shipping label printing",
+            "runsPerWeek": 120
+        },
+        {
+            "automatablePct": 85,
+            "errorRatePct": 6,
+            "minutesPerRun": 4,
+            "name": "Delivery status emails",
+            "runsPerWeek": 90
+        },
+        {
+            "automatablePct": 70,
+            "errorRatePct": 8,
+            "minutesPerRun": 25,
+            "name": "Route spreadsheet updates",
+            "runsPerWeek": 15
+        },
+        {
+            "automatablePct": 75,
+            "errorRatePct": 10,
+            "minutesPerRun": 12,
+            "name": "Freight invoice checking",
+            "runsPerWeek": 40
+        },
+        {
+            "automatablePct": 55,
+            "errorRatePct": 12,
+            "minutesPerRun": 45,
+            "name": "Inventory count sheets",
+            "runsPerWeek": 5
+        },
+        {
+            "automatablePct": 60,
+            "errorRatePct": 5,
+            "minutesPerRun": 15,
+            "name": "Returns sorting log",
+            "runsPerWeek": 20
+        }
+    ]
+}
