@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 456" role="img" aria-label="Saveable hours per week by task">
+<rect width="880" height="456" fill="#171106"/>
+<text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#fff7e0">ARA 1218 — Saveable hours/week by task (ranked)</text>
+<text x="40" y="76" font-family="monospace" font-size="15" fill="#f5c542">total 31.34 h/week · 135.81 h/month · coverage 76.4%</text>
+<text x="40" y="126" font-family="monospace" font-size="14" fill="#ffe9b0">#1 Shipping label printing</text>
+<rect x="360" y="104" width="430.0" height="30" rx="15" fill="#f5c542"/>
+<text x="802.0" y="125" font-family="monospace" font-size="14" fill="#fff7e0">10.8 h · score 77.8</text>
+<text x="40" y="182" font-family="monospace" font-size="14" fill="#ffe9b0">#2 Freight invoice checking</text>
+<rect x="360" y="160" width="238.9" height="30" rx="15" fill="#f5c542"/>
+<text x="610.9" y="181" font-family="monospace" font-size="14" fill="#fff7e0">6.0 h · score 54.5</text>
+<text x="40" y="238" font-family="monospace" font-size="14" fill="#ffe9b0">#3 Delivery status emails</text>
+<rect x="360" y="216" width="203.1" height="30" rx="15" fill="#f5c542"/>
+<text x="575.1" y="237" font-family="monospace" font-size="14" fill="#fff7e0">5.1 h · score 52.2</text>
+<text x="40" y="294" font-family="monospace" font-size="14" fill="#ffe9b0">#4 Route spreadsheet updates</text>
+<rect x="360" y="272" width="174.4" height="30" rx="15" fill="#f5c542"/>
+<text x="546.4" y="293" font-family="monospace" font-size="14" fill="#fff7e0">4.38 h · score 44.5</text>
+<text x="40" y="350" font-family="monospace" font-size="14" fill="#ffe9b0">#5 Returns sorting log</text>
+<rect x="360" y="328" width="119.4" height="30" rx="15" fill="#f5c542"/>
+<text x="491.4" y="349" font-family="monospace" font-size="14" fill="#fff7e0">3.0 h · score 34.0</text>
+<text x="40" y="406" font-family="monospace" font-size="14" fill="#ffe9b0">#6 Inventory count sheets</text>
+<rect x="360" y="384" width="82.0" height="30" rx="15" fill="#f5c542"/>
+<text x="454.0" y="405" font-family="monospace" font-size="14" fill="#fff7e0">2.06 h · score 29.2</text>
+</svg>
